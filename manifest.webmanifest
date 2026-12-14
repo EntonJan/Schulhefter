@@ -1,1 +1,1 @@
-{"name":"Hefter","short_name":"Hefter","start_url":"./","display":"standalone","background_color":"#140d1c","theme_color":"#140d1c","icons":[{"src":"icon-512.png","sizes":"512x512","type":"image/png"},{"src":"apple-touch-icon.png","sizes":"180x180","type":"image/png"}]}
+{"name": "Hefter", "short_name": "Hefter", "start_url": "./?app=1", "display": "browser", "background_color": "#140d1c", "theme_color": "#140d1c", "icons": [{"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}, {"src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}]}

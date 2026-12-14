@@ -14,7 +14,7 @@ a{color:#f3d27a}
 </style></head><body>
 <main><img src="icon-512.png" alt="Zauberbuch"><h1>Hefter</h1><p id="msg">Leg diese Seite jetzt auf deinen Homescreen:<br>iPad: Teilen → „Zum Home-Bildschirm“<br>Android: Menü ⋮ → „Zum Startbildschirm hinzufügen“</p><p><a href="https://claude.ai/artifact/LU6U36kRvCDwBmJNEfzhvJ">Hefter öffnen</a></p></main>
 <script>
-{const standalone=window.matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+{const standalone=window.matchMedia('(display-mode: standalone)').matches||navigator.standalone||/[?&]app=1/.test(location.search);
 if(standalone){document.getElementById("msg").textContent="Wird geöffnet …";location.replace("https://claude.ai/artifact/LU6U36kRvCDwBmJNEfzhvJ");}}
 </script>
 </body></html>
