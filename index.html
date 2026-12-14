@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hefter</title>
+<meta name="apple-mobile-web-app-title" content="Hefter">
+<meta name="theme-color" content="#140d1c">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icon-512.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#140d1c;color:#f3e6c4;font:17px/1.5 Georgia,serif;text-align:center}
+img{width:160px;height:160px;border-radius:28px}
+a{color:#f3d27a}
+</style></head><body>
+<main><img src="icon-512.png" alt="Zauberbuch"><h1>Hefter</h1><p id="msg">Leg diese Seite jetzt auf deinen Homescreen:<br>iPad: Teilen → „Zum Home-Bildschirm“<br>Android: Menü ⋮ → „Zum Startbildschirm hinzufügen“</p><p><a href="https://claude.ai/artifact/LU6U36kRvCDwBmJNEfzhvJ">Hefter öffnen</a></p></main>
+<script>
+{const standalone=window.matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+if(standalone){document.getElementById("msg").textContent="Wird geöffnet …";location.replace("https://claude.ai/artifact/LU6U36kRvCDwBmJNEfzhvJ");}}
+</script>
+</body></html>
